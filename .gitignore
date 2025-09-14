@@ -1,0 +1,39 @@
+# Node
+node_modules/
+bun.lock
+bunfig.toml
+
+# Build
+/dist/
+/build/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Test
+/coverage/
+/cypress/screenshots/
+/cypress/videos/
+
+# Misc
+.env
+.env.*
+
+# Docker
+*.pid
+
+# Others
+*.swp
+*.swo
+
+# Ignore local scripts output
+scripts/*.log
